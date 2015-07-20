@@ -1,1 +1,0 @@
-I should probably look into getting everything to look right on iOS 6 devices.
